@@ -20,6 +20,7 @@ VIP_CONFIG = {
     
     # Haris Campus k liye ID 30 aur 66:
     "Haris": ["30", "66"],
+    "Al Rasool": ["1"],
     
     # Mazeed campuses aap yahan add kr skte hain, jaise:
     # "Boys Campus": ["1", "5"],
